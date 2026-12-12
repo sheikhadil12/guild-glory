@@ -1,0 +1,33 @@
+{
+  "adil": {
+    "password": "62a7722a6980745a3ef86f0c7a14a0216b674dcb49ef898bed75777f61addd94",
+    "is_admin": true,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3108168272",
+        "clan_id": "3108168272",
+        "group_id": "3108168272",
+        "count": 4,
+        "region": "BD",
+        "at": 1797060543.754615
+      },
+      {
+        "guild_id": "3078644454",
+        "clan_id": "3078644454",
+        "group_id": "3078644454",
+        "count": 4,
+        "region": "BD",
+        "at": 1797062301.460068
+      }
+    ],
+    "created": 1797060465.3664522
+  },
+  "erfan": {
+    "password": "8925f20dc372cb1275d7038da5f8e987571eeab194e31addbe409f63736b3246",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [],
+    "created": 1797064729.1881106
+  }
+}

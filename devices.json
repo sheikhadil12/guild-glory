@@ -1,0 +1,15 @@
+{
+  "8557820809": {
+    "unique_device_id": "Google|62a53d8f-3096-4b5e-99ea-fb5e88c83f41",
+    "brand": "Samsung",
+    "model": "SM-G998B",
+    "gpu_renderer": "Adreno (TM) 660",
+    "system_software": "Android OS 12 / API-31",
+    "screen_width": 2400,
+    "screen_height": 1080,
+    "screen_dpi": "400",
+    "memory": 5602,
+    "processor_details": "ARM64 FP ASIMD AES | 2840 | 8",
+    "client_ip": "110.233.130.40"
+  }
+}
